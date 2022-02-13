@@ -33,3 +33,9 @@ This map will be stored and read from documentIdMap's log in storage.
 > In simple words, we store the blockIndex of every new document log's head segment in a collection.
 > 
 > Since size_of(BlockIndex) is known, the time complexity is `O(1)*timeForHardDiskToSeek`
+
+## Store the Array in memory
+
+In a scenario where document size is very small (let be average 128 bytes) we may prefer block size of 1024 at most to store documents efficiently. If the db has 1Billion documents we one may have to iterate over 31250000 blocks, which may take a while.
+
+Thus an easy solution is to store the array of documentId Map in memory. So time complexity becomes pure `O(1)`.
