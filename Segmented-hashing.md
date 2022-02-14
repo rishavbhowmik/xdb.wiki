@@ -2,7 +2,7 @@ Another one off my segmentation ideas.
 
 Efficient Scalable hashing.
 
-```
+```ts
 type Segment<T> = {
     startIndex: number,
     array: T[]
