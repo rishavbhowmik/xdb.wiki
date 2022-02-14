@@ -1,4 +1,4 @@
-Another one off my segmentation ideas.
+I love segmenting everything, thought I invested something, but realised its already called Quadratic Probing.
 
 Efficient Scalable hashing.
 
