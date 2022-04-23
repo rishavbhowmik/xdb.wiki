@@ -1,3 +1,6 @@
+
+Send payload to thread video channel, return response via channel. Use Arc for locking the index ptr, if multiple thread ares required for a single index
+
 ```rs
 fn poc() {
     use std::sync::{Arc, Mutex};
