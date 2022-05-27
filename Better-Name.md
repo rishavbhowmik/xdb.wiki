@@ -20,3 +20,12 @@
 /index/            <- Indexing logic
 
 ```
+
+### Logchain
+
+In storage file we map the file in blocks of fixed sizes, where each block has an index number.
+Now a list of these blocks, is what we need for storing logs(data which can be appended).
+Now a quick name for this could be `blockchain`!!! W*f
+So lets call it log chain... I am going crazy
+
+I finally got a sensible name pagelist. I hope it's sensible if I name blocks as pages (which is more correct speaking of other storage engines such as sqlite) 
