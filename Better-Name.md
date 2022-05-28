@@ -21,7 +21,7 @@
 
 ```
 
-### Logchain
+### Story of Logchain
 
 In storage file we map the file in blocks of fixed sizes, where each block has an index number.
 Now a list of these blocks, is what we need for storing logs(data which can be appended).
