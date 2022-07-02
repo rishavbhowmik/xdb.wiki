@@ -6,5 +6,7 @@ You can link assets of same package.
 
 We can do something similar within the same mod
 
+All of your top level module declarations should go in main.rs
+
 <img width="1871" alt="Screenshot 2022-07-02 at 8 01 37 PM" src="https://user-images.githubusercontent.com/80034794/177005007-724a984e-0b2c-4289-98bf-e15478511d7a.png">
 
