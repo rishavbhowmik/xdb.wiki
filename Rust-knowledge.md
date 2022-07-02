@@ -15,7 +15,7 @@ All of your top level module declarations should go in main.rs
 
 Check [syn](https://docs.rs/syn/latest/syn/)
 
-### Need to review if we can skip compilation debug code for prod
+### Need to review if we can skip compilation of debug code for prod
 
 Currently we have used
 
