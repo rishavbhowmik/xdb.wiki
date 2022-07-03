@@ -25,3 +25,15 @@ Currently we have used
    // return Err(<some error>)
  }
 ```
+
+### Iter zip
+
+When traversing an array you can use zip to pair another array into it.
+
+[std::iter::Zip](https://doc.rust-lang.org/std/iter/struct.Zip.html)
+
+Check implementation here:
+
+
+<img width="750" alt="Screenshot 2022-07-03 at 9 11 39 PM" src="https://user-images.githubusercontent.com/80034794/177046960-146bf655-de08-4c50-a167-77eed3fcf9d9.png">
+
