@@ -43,7 +43,7 @@ for (a_i, b_i) in a.iter().zip(b()) {
 }
 ```
 
-### Closures
+### Closures `|| { }`
 
 https://doc.rust-lang.org/book/ch13-01-closures.html
 
