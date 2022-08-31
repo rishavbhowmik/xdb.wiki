@@ -42,3 +42,31 @@ for (a_i, b_i) in a.iter().zip(b()) {
   // -> (3, 13) 
 }
 ```
+
+### Closures
+
+https://doc.rust-lang.org/book/ch13-01-closures.html
+
+```rs
+fn add_more(num: usize) -> impl FnOnce() -> usize {
+    move || {
+        println!("func{}", num.clone());
+        num.clone()
+    }
+}
+
+fn main() {
+    let mut funcs = vec![];
+
+    funcs.push(add_more(1));
+    funcs.push(add_more(2));
+    funcs.push(add_more(3));
+
+    let mut sum = 0;
+    for func in funcs {
+        sum += func();
+    }
+    
+    println!("{}", sum);
+}
+```
